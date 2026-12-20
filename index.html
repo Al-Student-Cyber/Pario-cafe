@@ -10,6 +10,8 @@
   <style>
     :root {
       --bg: #f4efe6;
+      --hero-bg: #eae2d3;
+      --hero-border: #d4c9b4;
       --olive-card: #4b563c;
       --olive-dark: #353d2a;
       --ink: #23261f;
@@ -38,9 +40,9 @@
     }
 
     header.hero {
-      background: var(--olive-card);
-      color: var(--on-olive);
-      border: 1px solid var(--border);
+      background: var(--hero-bg);
+      color: var(--olive-dark);
+      border: 1px solid var(--hero-border);
       border-radius: 22px;
       padding: 30px 24px;
       text-align: center;
@@ -52,12 +54,12 @@
       height: 122px;
       border-radius: 50%;
       background: var(--olive-dark);
-      border: 3px solid var(--on-olive);
+      border: 3px solid var(--olive-card);
       display: flex;
       align-items: center;
       justify-content: center;
       margin: 0 auto 14px;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+      box-shadow: 0 8px 20px rgba(53, 61, 42, 0.14);
     }
 
     .brand {
@@ -68,10 +70,10 @@
     }
 
     .subtitle {
-      color: var(--on-olive);
+      color: var(--olive-dark);
       margin-top: 4px;
       font-size: 1.08rem;
-      font-weight: 600;
+      font-weight: 700;
     }
 
     .cta-row {
@@ -88,18 +90,18 @@
       border-radius: 999px;
       font-weight: 700;
       font-size: 0.95rem;
-      border: 1px solid var(--on-olive);
+      border: 1.5px solid var(--olive-dark);
       transition: 0.2s ease;
     }
 
     .btn-primary {
-      background: var(--on-olive);
-      color: var(--olive-dark);
+      background: var(--olive-dark);
+      color: var(--on-olive);
     }
 
     .btn-outline {
       background: transparent;
-      color: var(--on-olive);
+      color: var(--olive-dark);
     }
 
     .grid {
@@ -153,12 +155,11 @@
     }
 
     .note {
-      margin-top: 12px;
-      padding: 10px 14px;
+      padding: 12px 14px;
       background: var(--olive-dark);
       border-radius: 12px;
       color: var(--on-olive-muted);
-      font-size: 0.94rem;
+      font-size: 0.98rem;
       font-weight: 600;
     }
 
@@ -227,12 +228,7 @@
 
       <section class="card">
         <h2>الحلى</h2>
-        <ul class="menu-list">
-          <li class="menu-item"><span>كوكيز</span><span class="price">حسب التوفر</span></li>
-          <li class="menu-item"><span>كيكة يومية</span><span class="price">حسب التوفر</span></li>
-          <li class="menu-item"><span>مخبوزات</span><span class="price">حسب التوفر</span></li>
-        </ul>
-        <div class="note">يُرجى سؤال الكاشير عن توفر الحلى.</div>
+        <div class="note">اسأل الكاشير عن التوفر.</div>
       </section>
 
       <section class="card">
