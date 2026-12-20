@@ -8,7 +8,7 @@
     :root {
       --olive: #364129;
       --olive-soft: #4a573b;
-      --beige: #f4f3ef;
+      --beige: #f0eee7;
       --card: #fbfaf7;
       --border: #dcd9cf;
       --text: #22281c;
@@ -34,27 +34,30 @@
       margin: 0 auto;
     }
 
+    /* الجزء العلوي بيج والشعار أخضر */
     header {
-      background-color: var(--olive);
-      color: var(--beige);
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
       border-radius: 24px;
       padding: 44px 24px;
       text-align: center;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
 
     .logo-circle {
-      width: 116px;
-      height: 116px;
+      width: 120px;
+      height: 120px;
       border-radius: 50%;
-      border: 2px solid var(--beige);
+      background-color: var(--olive);
+      color: var(--card);
       margin: 0 auto 18px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       letter-spacing: 2px;
-      background-color: rgba(244, 243, 239, 0.06);
+      box-shadow: 0 6px 18px rgba(54, 65, 41, 0.16);
     }
 
     .logo-main {
@@ -66,15 +69,15 @@
     .logo-sub {
       font-size: 0.65rem;
       text-transform: uppercase;
-      opacity: 0.85;
+      opacity: 0.9;
       margin-top: 4px;
     }
 
     header p {
       max-width: 520px;
       margin: 0 auto;
-      font-size: 0.98rem;
-      opacity: 0.92;
+      font-size: 1rem;
+      color: var(--muted);
     }
 
     section {
@@ -93,42 +96,58 @@
       border-bottom: 1px solid var(--border);
     }
 
-    table {
-      width: 100%;
-      border-collapse: collapse;
+    /* بطاقات القائمة بنفس ستايل ساعات العمل */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
     }
 
-    th, td {
-      padding: 12px 10px;
-      text-align: right;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.96rem;
+    .menu-card {
+      background-color: var(--beige);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
     }
 
-    th {
+    .menu-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .menu-card strong {
       color: var(--olive);
-      font-weight: 700;
-    }
-
-    tr:last-child td {
-      border-bottom: none;
+      font-size: 1.05rem;
     }
 
     .price {
-      text-align: left;
       white-space: nowrap;
-      font-weight: 600;
+      font-weight: 700;
       color: var(--olive-soft);
+      font-size: 0.95rem;
+    }
+
+    .menu-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.5;
     }
 
     .info-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
+      gap: 14px;
     }
 
     .info-box {
       background-color: var(--beige);
+      border: 1px solid var(--border);
       border-radius: 14px;
       padding: 16px;
     }
@@ -147,20 +166,21 @@
       text-decoration: underline;
     }
 
+    /* الأزرار اثنينهم بنفس اللون الغامق */
     .cta-wrap {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
       gap: 12px;
-      margin-top: 28px;
+      margin-top: 26px;
     }
 
     .btn {
       display: inline-block;
       background-color: var(--olive);
-      color: var(--beige);
+      color: var(--card);
       text-decoration: none;
-      padding: 13px 26px;
+      padding: 13px 28px;
       border-radius: 999px;
       font-weight: 600;
       transition: background-color 0.2s ease;
@@ -168,16 +188,6 @@
 
     .btn:hover {
       background-color: var(--olive-soft);
-    }
-
-    .btn-outline {
-      background-color: transparent;
-      color: var(--olive);
-      border: 1.5px solid var(--olive);
-    }
-
-    .btn-outline:hover {
-      background-color: var(--beige);
     }
 
     footer {
@@ -200,42 +210,47 @@
 
     <section>
       <h2>القائمة</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>الصنف</th>
-            <th>الوصف</th>
-            <th class="price">السعر</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>إسبريسو</td>
-            <td>جرعة مركزة بإيحاءات الكاكاو والمكسرات</td>
-            <td class="price">14 ر.س</td>
-          </tr>
-          <tr>
-            <td>لاتيه باريو</td>
-            <td>إسبريسو مع حليب مخمّر ولمسة فانيلا خفيفة</td>
-            <td class="price">20 ر.س</td>
-          </tr>
-          <tr>
-            <td>فلات وايت</td>
-            <td>توازن ناعم بين القهوة والحليب</td>
-            <td class="price">19 ر.س</td>
-          </tr>
-          <tr>
-            <td>V60 مقطر</td>
-            <td>تحضير يدوي يبرز صفاء المحصول</td>
-            <td class="price">23 ر.س</td>
-          </tr>
-          <tr>
-            <td>كورتادو بارد</td>
-            <td>منعش ومتوازن لأيام الصيف</td>
-            <td class="price">21 ر.س</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-card-header">
+            <strong>إسبريسو</strong>
+            <span class="price">14 ر.س</span>
+          </div>
+          <p>جرعة مركزة بإيحاءات الكاكاو والمكسرات</p>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-header">
+            <strong>لاتيه باريو</strong>
+            <span class="price">20 ر.س</span>
+          </div>
+          <p>إسبريسو مع حليب مخمّر ولمسة فانيلا خفيفة</p>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-header">
+            <strong>فلات وايت</strong>
+            <span class="price">19 ر.س</span>
+          </div>
+          <p>توازن ناعم بين القهوة والحليب</p>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-header">
+            <strong>V60 مقطر</strong>
+            <span class="price">23 ر.س</span>
+          </div>
+          <p>تحضير يدوي يبرز صفاء المحصول</p>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-header">
+            <strong>كورتادو بارد</strong>
+            <span class="price">21 ر.س</span>
+          </div>
+          <p>منعش ومتوازن لأيام الصيف</p>
+        </div>
+      </div>
     </section>
 
     <section>
@@ -262,7 +277,7 @@
         <a class="btn" href="https://www.instagram.com/pario.cafe?cnvx=dnoweWI2aGd5YnRo" target="_blank" rel="noopener noreferrer">
           حساب الإنستغرام
         </a>
-        <a class="btn btn-outline" href="https://maps.app.goo.gl/vV4KAzSxoFXpzW4W7?g_st=ic" target="_blank" rel="noopener noreferrer">
+        <a class="btn" href="https://maps.app.goo.gl/vV4KAzSxoFXpzW4W7?g_st=ic" target="_blank" rel="noopener noreferrer">
           موقع المقهى
         </a>
       </div>
