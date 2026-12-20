@@ -4,16 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PARIÓ Specialty Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #f4efe6;
       --olive-card: #4b563c;
       --olive-dark: #353d2a;
-      --olive-soft: #5c684b;
       --ink: #23261f;
-      --on-olive: #f7f4ed;
-      --on-olive-muted: #dce2d2;
-      --border: rgba(247, 244, 237, 0.22);
+      --on-olive: #fbf8f3;
+      --on-olive-muted: #e5eadc;
+      --border: rgba(251, 248, 243, 0.24);
     }
 
     * {
@@ -23,10 +25,10 @@
     }
 
     body {
-      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      font-family: "Cairo", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
       background: var(--bg);
       color: var(--ink);
-      line-height: 1.65;
+      line-height: 1.75;
       padding: 24px 16px 48px;
     }
 
@@ -46,8 +48,8 @@
     }
 
     .logo-circle {
-      width: 118px;
-      height: 118px;
+      width: 122px;
+      height: 122px;
       border-radius: 50%;
       background: var(--olive-dark);
       border: 3px solid var(--on-olive);
@@ -60,15 +62,16 @@
 
     .brand {
       letter-spacing: 0.12em;
-      font-size: 1.45rem;
+      font-size: 1.5rem;
       font-weight: 800;
       color: var(--on-olive);
     }
 
     .subtitle {
-      color: var(--on-olive-muted);
+      color: var(--on-olive);
       margin-top: 4px;
-      font-size: 1rem;
+      font-size: 1.08rem;
+      font-weight: 600;
     }
 
     .cta-row {
@@ -81,10 +84,10 @@
 
     .btn {
       text-decoration: none;
-      padding: 11px 18px;
+      padding: 11px 20px;
       border-radius: 999px;
-      font-weight: 600;
-      font-size: 0.92rem;
+      font-weight: 700;
+      font-size: 0.95rem;
       border: 1px solid var(--on-olive);
       transition: 0.2s ease;
     }
@@ -113,7 +116,8 @@
     }
 
     h2 {
-      font-size: 1.2rem;
+      font-size: 1.24rem;
+      font-weight: 800;
       color: var(--on-olive);
       margin-bottom: 14px;
       padding-bottom: 8px;
@@ -133,6 +137,8 @@
       gap: 12px;
       padding-bottom: 8px;
       border-bottom: 1px dashed var(--border);
+      font-size: 1.02rem;
+      font-weight: 600;
     }
 
     .menu-item:last-child {
@@ -152,7 +158,8 @@
       background: var(--olive-dark);
       border-radius: 12px;
       color: var(--on-olive-muted);
-      font-size: 0.9rem;
+      font-size: 0.94rem;
+      font-weight: 600;
     }
 
     .hours-table {
@@ -170,7 +177,8 @@
 
     .hours-table td {
       padding: 10px 4px;
-      font-size: 0.95rem;
+      font-size: 1rem;
+      font-weight: 600;
       color: var(--on-olive);
     }
 
@@ -187,7 +195,7 @@
       <div class="logo-circle" aria-label="شعار PARIÓ">
         <div class="brand">PARIÓ</div>
       </div>
-      <p class="subtitle">مقهى هادئ وسط حي</p>
+      <p class="subtitle">ركن دافئ لقهوتك اليومية</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#menu">القائمة</a>
         <a class="btn btn-outline" href="https://www.instagram.com/" target="_blank" rel="noopener">إنستغرام</a>
