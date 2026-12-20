@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PARIÓ — Specialty Coffee</title>
+  <style>
+    :root {
+      --olive: #364129;
+      --olive-soft: #4a573b;
+      --beige: #f4f3ef;
+      --card: #fbfaf7;
+      --border: #dcd9cf;
+      --text: #22281c;
+      --muted: #5d6456;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--beige);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      line-height: 1.7;
+      padding: 32px 18px 64px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header {
+      background-color: var(--olive);
+      color: var(--beige);
+      border-radius: 24px;
+      padding: 44px 24px;
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .logo-circle {
+      width: 116px;
+      height: 116px;
+      border-radius: 50%;
+      border: 2px solid var(--beige);
+      margin: 0 auto 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: 2px;
+      background-color: rgba(244, 243, 239, 0.06);
+    }
+
+    .logo-main {
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .logo-sub {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      opacity: 0.85;
+      margin-top: 4px;
+    }
+
+    header p {
+      max-width: 520px;
+      margin: 0 auto;
+      font-size: 0.98rem;
+      opacity: 0.92;
+    }
+
+    section {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px 22px;
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      color: var(--olive);
+      font-size: 1.3rem;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 12px 10px;
+      text-align: right;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.96rem;
+    }
+
+    th {
+      color: var(--olive);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .price {
+      text-align: left;
+      white-space: nowrap;
+      font-weight: 600;
+      color: var(--olive-soft);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .info-box {
+      background-color: var(--beige);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .info-box strong {
+      display: block;
+      color: var(--olive);
+      margin-bottom: 4px;
+    }
+
+    .info-link {
+      display: inline-block;
+      margin-top: 8px;
+      color: var(--olive);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    .cta-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--olive);
+      color: var(--beige);
+      text-decoration: none;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-weight: 600;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--olive-soft);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--olive);
+      border: 1.5px solid var(--olive);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--beige);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo-circle" aria-label="PARIÓ Logo">
+        <span class="logo-main">PARIÓ</span>
+        <span class="logo-sub">COFFEE</span>
+      </div>
+      <p>قهوة مختصة محضّرة بهدوء، وتفاصيل يومية تجمع بين النقاء والدفء.</p>
+    </header>
+
+    <section>
+      <h2>القائمة</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>الصنف</th>
+            <th>الوصف</th>
+            <th class="price">السعر</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>إسبريسو</td>
+            <td>جرعة مركزة بإيحاءات الكاكاو والمكسرات</td>
+            <td class="price">14 ر.س</td>
+          </tr>
+          <tr>
+            <td>لاتيه باريو</td>
+            <td>إسبريسو مع حليب مخمّر ولمسة فانيلا خفيفة</td>
+            <td class="price">20 ر.س</td>
+          </tr>
+          <tr>
+            <td>فلات وايت</td>
+            <td>توازن ناعم بين القهوة والحليب</td>
+            <td class="price">19 ر.س</td>
+          </tr>
+          <tr>
+            <td>V60 مقطر</td>
+            <td>تحضير يدوي يبرز صفاء المحصول</td>
+            <td class="price">23 ر.س</td>
+          </tr>
+          <tr>
+            <td>كورتادو بارد</td>
+            <td>منعش ومتوازن لأيام الصيف</td>
+            <td class="price">21 ر.س</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>ساعات العمل والموقع</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <strong>الأحد – الخميس</strong>
+          <span>6:30 ص – 11:30 م</span>
+        </div>
+        <div class="info-box">
+          <strong>الجمعة – السبت</strong>
+          <span>7:30 ص – 12:00 ص</span>
+        </div>
+        <div class="info-box">
+          <strong>الموقع</strong>
+          <span>الخبر — خرائط قوغل</span>
+          <a class="info-link" href="https://maps.app.goo.gl/vV4KAzSxoFXpzW4W7?g_st=ic" target="_blank" rel="noopener noreferrer">
+            فتح الموقع
+          </a>
+        </div>
+      </div>
+
+      <div class="cta-wrap">
+        <a class="btn" href="https://www.instagram.com/pario.cafe?cnvx=dnoweWI2aGd5YnRo" target="_blank" rel="noopener noreferrer">
+          حساب الإنستغرام
+        </a>
+        <a class="btn btn-outline" href="https://maps.app.goo.gl/vV4KAzSxoFXpzW4W7?g_st=ic" target="_blank" rel="noopener noreferrer">
+          موقع المقهى
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 PARIÓ Specialty Coffee
+    </footer>
+  </div>
+</body>
+</html>
