@@ -8,10 +8,10 @@
     :root {
       --bg: #f4f3ef;
       --olive: #364129;
-      --olive-light: #435034;
-      --border-olive: #566644;
+      --surface: #fbfaf7;
+      --header-bg: #e9e5db;
       --card-bg: #ebe7dc;
-      --border-beige: #d5d0c3;
+      --border: #d5d0c3;
     }
 
     * {
@@ -48,7 +48,7 @@
 
     .beige-card {
       background-color: var(--card-bg);
-      border: 1px solid var(--border-beige);
+      border: 1px solid var(--border);
       border-radius: 16px;
       padding: 36px 24px;
       margin: 0 auto 38px;
@@ -121,38 +121,52 @@
       margin: 0;
     }
 
+    .menu-block-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--olive);
+      margin: 26px auto 10px;
+      text-align: center;
+    }
+
     table {
       width: 100%;
       border-collapse: collapse;
-      margin: 18px auto 28px;
-      background-color: var(--olive);
-      color: var(--bg);
+      margin: 0 auto 18px;
+      background-color: var(--surface);
       border-radius: 12px;
       overflow: hidden;
-      border: 1px solid var(--border-olive);
+      border: 1px solid var(--border);
     }
 
     th, td {
       padding: 14px 16px;
-      border: 1px solid var(--border-olive);
+      border: 1px solid var(--border);
       text-align: center;
       font-size: 15px;
-      color: var(--bg);
+      color: var(--olive);
     }
 
     th {
-      background-color: var(--olive-light);
+      background-color: var(--header-bg);
       font-weight: 700;
     }
 
-    .section-row td {
-      background-color: var(--olive-light);
-      font-weight: 700;
+    td {
+      background-color: var(--surface);
+      font-weight: 400;
+    }
+
+    .section-header th {
+      background-color: var(--header-bg);
+      color: var(--olive);
       font-size: 16px;
+      font-weight: 700;
     }
 
     .dessert-row td {
-      background-color: var(--olive-light);
+      background-color: var(--header-bg);
+      color: var(--olive);
       font-weight: 700;
     }
   </style>
@@ -199,17 +213,16 @@
     <hr class="green-line">
 
     <h2>قائمة الطعام (OUR MENU):</h2>
+
+    <div class="menu-block-title">المشروبات الحارة</div>
     <table>
       <thead>
-        <tr>
+        <tr class="section-header">
           <th>الصنف</th>
           <th>السعر</th>
         </tr>
       </thead>
       <tbody>
-        <tr class="section-row">
-          <td colspan="2">المشروبات الحارة</td>
-        </tr>
         <tr>
           <td>إسبريسو</td>
           <td>14 ر.س</td>
@@ -230,9 +243,18 @@
           <td>قهوة مقطرة (V60)</td>
           <td>22 ر.س</td>
         </tr>
-        <tr class="section-row">
-          <td colspan="2">المشروبات الباردة</td>
+      </tbody>
+    </table>
+
+    <div class="menu-block-title">المشروبات الباردة</div>
+    <table>
+      <thead>
+        <tr class="section-header">
+          <th>الصنف</th>
+          <th>السعر</th>
         </tr>
+      </thead>
+      <tbody>
         <tr>
           <td>آيس سبانش لاتيه</td>
           <td>23 ر.س</td>
