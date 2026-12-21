@@ -1,257 +1,184 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PARIÓ Specialty Coffee</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>باريو قهوة حي</title>
   <style>
-    :root {
-      --bg: #f4efe6;
-      --olive: #4b563c;
-      --olive-dark: #353d2a;
-      --ink: #2c3026;
-      --on-olive: #fbf8f3;
-      --border: rgba(251, 248, 243, 0.22);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
     body {
-      font-family: "Tajawal", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
-      font-weight: 400;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.75;
-      padding: 28px 16px 48px;
-    }
-
-    .wrap {
-      max-width: 820px;
-      margin: 0 auto;
-    }
-
-    header.hero {
-      background: var(--bg);
-      color: var(--olive-dark);
-      border: 1px solid rgba(75, 86, 60, 0.22);
-      border-radius: 22px;
-      padding: 32px 24px;
+      background-color: #f4f3ef;
+      color: #364129;
+      font-family: Arial, Tahoma, sans-serif;
       text-align: center;
-      margin-bottom: 22px;
+      margin: 20px;
+    }
+
+    h1, h2 {
+      color: #364129;
+    }
+
+    hr {
+      border: 1px solid #dedad0;
+      width: 80%;
     }
 
     .logo-circle {
-      width: 122px;
-      height: 122px;
+      width: 150px;
+      height: 150px;
       border-radius: 50%;
-      background: var(--olive);
+      background-color: #364129;
+      color: #f4f3ef;
       display: flex;
       align-items: center;
       justify-content: center;
-      margin: 0 auto 16px;
-      box-shadow: 0 8px 20px rgba(75, 86, 60, 0.16);
+      margin: 0 auto;
+      font-size: 26px;
+      font-weight: bold;
+      letter-spacing: 1px;
     }
 
-    .brand {
-      letter-spacing: 0.12em;
-      font-size: 1.45rem;
-      font-weight: 700;
-      color: var(--on-olive);
-    }
-
-    .subtitle {
-      color: var(--olive-dark);
-      margin-top: 6px;
-      font-size: 1.08rem;
-      font-weight: 500;
-    }
-
-    .tagline-sub {
-      color: var(--olive);
-      margin-top: 4px;
-      font-size: 0.95rem;
-      font-weight: 400;
-    }
-
-    .cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      justify-content: center;
-      margin-top: 22px;
-    }
-
-    .btn {
+    a {
+      display: inline-block;
+      color: #f4f3ef;
+      background-color: #364129;
+      padding: 10px 20px;
+      margin: 5px;
       text-decoration: none;
-      padding: 10px 22px;
-      border-radius: 999px;
-      font-weight: 500;
-      font-size: 0.95rem;
-      background: var(--olive);
-      color: var(--on-olive);
-      border: 1px solid var(--olive);
-      transition: 0.2s ease;
+      border-radius: 8px;
     }
 
-    .btn:hover {
-      background: var(--olive-dark);
-      border-color: var(--olive-dark);
+    ul {
+      list-style-type: none;
+      padding: 0;
+      line-height: 2;
     }
 
-    .grid {
-      display: grid;
-      gap: 18px;
+    table {
+      width: 90%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background-color: #ffffff;
     }
 
-    section.card {
-      background: var(--olive);
-      color: var(--on-olive);
-      border-radius: 18px;
-      padding: 22px;
-    }
-
-    h2 {
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--on-olive);
-      margin-bottom: 14px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .menu-list {
-      list-style: none;
-      display: grid;
-      gap: 10px;
-    }
-
-    .menu-item {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 12px;
-      padding-bottom: 8px;
-      border-bottom: 1px dashed var(--border);
-      font-size: 1.02rem;
-      font-weight: 400;
-    }
-
-    .menu-item:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .price {
-      color: var(--on-olive);
-      font-weight: 400;
-      font-size: 0.98rem;
-      white-space: nowrap;
-      opacity: 0.95;
-    }
-
-    .note {
-      padding: 12px 14px;
-      background: var(--olive-dark);
-      border-radius: 12px;
-      color: var(--on-olive);
-      font-size: 0.98rem;
-      font-weight: 400;
+    th, td {
+      border: 1px solid #dedad0;
+      padding: 10px;
       text-align: center;
     }
 
-    .hours-table {
-      width: 100%;
-      border-collapse: collapse;
-    }
-
-    .hours-table tr {
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hours-table tr:last-child {
-      border-bottom: none;
-    }
-
-    .hours-table td {
-      padding: 10px 4px;
-      font-size: 1rem;
-      font-weight: 400;
-      color: var(--on-olive);
-    }
-
-    .hours-table td:last-child {
-      text-align: left;
-      font-weight: 400;
+    th {
+      background-color: #364129;
+      color: #f4f3ef;
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="hero">
-      <div class="logo-circle" aria-label="شعار PARIÓ">
-        <div class="brand">PARIÓ</div>
-      </div>
-      <p class="subtitle">قهوة مميزة في قلب الحي</p>
-      <p class="tagline-sub">مكانك الثابت والهادئ كلما احتجت استراحة</p>
-      <div class="cta-row">
-        <a class="btn" href="#menu">القائمة</a>
-        <a class="btn" href="https://www.instagram.com/" target="_blank" rel="noopener">إنستغرام</a>
-        <a class="btn" href="https://maps.google.com/?q=PARIO+Specialty+Coffee+Khobar" target="_blank" rel="noopener">الخريطة</a>
-      </div>
-    </header>
 
-    <main class="grid">
-      <section class="card" id="menu">
-        <h2>المشروبات الحارة</h2>
-        <ul class="menu-list">
-          <li class="menu-item"><span>إسبريسو</span><span class="price">14 ر.س</span></li>
-          <li class="menu-item"><span>كورتادو</span><span class="price">17 ر.س</span></li>
-          <li class="menu-item"><span>فلات وايت</span><span class="price">18 ر.س</span></li>
-          <li class="menu-item"><span>لاتيه حار</span><span class="price">19 ر.س</span></li>
-          <li class="menu-item"><span>قهوة مقطرة (V60)</span><span class="price">22 ر.س</span></li>
-        </ul>
-      </section>
+  <h1>باريو قهوة حي</h1>
 
-      <section class="card">
-        <h2>المشروبات الباردة</h2>
-        <ul class="menu-list">
-          <li class="menu-item"><span>آيس أمريكانو</span><span class="price">16 ر.س</span></li>
-          <li class="menu-item"><span>آيس لاتيه</span><span class="price">20 ر.س</span></li>
-          <li class="menu-item"><span>آيس سبانش لاتيه</span><span class="price">23 ر.س</span></li>
-          <li class="menu-item"><span>V60 مثلج</span><span class="price">23 ر.س</span></li>
-        </ul>
-      </section>
+  <p>وجهتك للقهوة المختصة، محاصيل فاخرة محمصة بعناية، ومشروبات تُحضّر لك بكل شغف.</p>
 
-      <section class="card">
-        <h2>الحلى</h2>
-        <div class="note">اسأل الكاشير عن التوفر.</div>
-      </section>
+  <hr>
+  <br>
 
-      <section class="card">
-        <h2>ساعات العمل</h2>
-        <table class="hours-table">
-          <tr>
-            <td>الأحد – الخميس</td>
-            <td>5:30 ص – 11:00 م</td>
-          </tr>
-          <tr>
-            <td>الجمعة</td>
-            <td>12:00 م – 11:00 م</td>
-          </tr>
-          <tr>
-            <td>السبت</td>
-            <td>9:00 ص – 11:00 م</td>
-          </tr>
-        </table>
-      </section>
-    </main>
-  </div>
+  <div class="logo-circle">PARIÓ</div>
+
+  <br><br>
+
+  <a href="https://www.instagram.com/pario.cafe?cnvx=dnoweWI2aGd5YnRo" target="_blank">اضغط هنا لمتابعة باريو على إنستغرام</a>
+
+  <h2>موقع المقهى:</h2>
+
+  <p>يسعدنا زيارتكم لفرع باريو، اضغط على الرابط للوصول إلى الموقع عبر خرائط قوقل:</p>
+  <a href="https://maps.app.goo.gl/vV4KAzSxoFXpzW4W7?g_st=ic" target="_blank">افتح موقع باريو على خرائط قوقل</a>
+
+  <h2>أوقات العمل:</h2>
+
+  <ul>
+    <li>الأحد إلى الخميس: 5:30 AM - 11:00 PM</li>
+    <li>الجمعة: 12:00 PM - 11:00 PM</li>
+    <li>السبت: 9:00 AM - 11:00 PM</li>
+  </ul>
+
+  <h2>قائمة المشروبات والحلويات (OUR MENU):</h2>
+
+  <table>
+    <tr>
+      <th>القسم</th>
+      <th>الصنف</th>
+      <th>السعر</th>
+    </tr>
+    <tr>
+      <td>القهوة الساخنة</td>
+      <td>إسبريسو بابا تولو (محصول فاخر) - Espresso Papa Tolo</td>
+      <td>15 SAR</td>
+    </tr>
+    <tr>
+      <td>القهوة الساخنة</td>
+      <td>إسبريسو - Espresso</td>
+      <td>12 SAR</td>
+    </tr>
+    <tr>
+      <td>القهوة الساخنة</td>
+      <td>أمريكانو - Americano</td>
+      <td>12 SAR</td>
+    </tr>
+    <tr>
+      <td>القهوة الساخنة</td>
+      <td>كورتادو - Cortado</td>
+      <td>13 SAR</td>
+    </tr>
+    <tr>
+      <td>القهوة الساخنة</td>
+      <td>فلات وايت - Flat White</td>
+      <td>14 SAR</td>
+    </tr>
+    <tr>
+      <td>القهوة الساخنة</td>
+      <td>لاتيه - Latte</td>
+      <td>15 SAR</td>
+    </tr>
+    <tr>
+      <td>القهوة الساخنة</td>
+      <td>كابتشينو - Cappuccino</td>
+      <td>15 SAR</td>
+    </tr>
+    <tr>
+      <td>المشروبات الباردة</td>
+      <td>ألفريدو - Alfredo</td>
+      <td>15 SAR</td>
+    </tr>
+    <tr>
+      <td>المشروبات الباردة</td>
+      <td>آيس أمريكانو - Iced Americano</td>
+      <td>13 SAR</td>
+    </tr>
+    <tr>
+      <td>المشروبات الباردة</td>
+      <td>آيس لاتيه - Iced Latte</td>
+      <td>16 SAR</td>
+    </tr>
+    <tr>
+      <td>المشروبات الباردة</td>
+      <td>آيس ماتشا - Iced Matcha</td>
+      <td>20 SAR</td>
+    </tr>
+    <tr>
+      <td>القهوة المقطرة</td>
+      <td>V60 (بارد - حار)</td>
+      <td>18 SAR</td>
+    </tr>
+    <tr>
+      <td>القهوة المقطرة</td>
+      <td>Papa Tolo V60 (محصول فاخر)</td>
+      <td>21 SAR</td>
+    </tr>
+    <tr>
+      <td>الحلويات</td>
+      <td>تشكيلة حلويات طازجة يومياً</td>
+      <td>اسأل الكاشير</td>
+    </tr>
+  </table>
+
 </body>
 </html>
