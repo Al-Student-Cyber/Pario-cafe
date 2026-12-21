@@ -7,11 +7,10 @@
   <style>
     :root {
       --bg: #f4f3ef;
-      --olive: #4b583b;
+      --olive: #364129;
       --surface: #fbfaf7;
-      --header-bg: #ebe7de;
-      --border: #d8d3c8;
-      --text: #4b583b;
+      --header-bg: #e9e5db;
+      --border: #d5d0c3;
     }
 
     * {
@@ -20,116 +19,123 @@
 
     body {
       margin: 0;
-      padding: 36px 20px 60px;
+      padding: 40px 20px 60px;
       background-color: var(--bg);
-      color: var(--text);
+      color: var(--olive);
       font-family: Arial, Tahoma, sans-serif;
       text-align: center;
     }
 
     .container {
-      max-width: 960px;
+      max-width: 820px;
       margin: 0 auto;
     }
 
     h1 {
-      margin: 0 0 22px;
+      margin: 0 0 14px;
       font-size: 38px;
       font-weight: 700;
       color: var(--olive);
     }
 
-    h2 {
-      margin: 34px 0 14px;
-      font-size: 24px;
-      font-weight: 700;
-      color: var(--olive);
-    }
-
-    .logo-circle {
-      width: 140px;
-      height: 140px;
-      border-radius: 50%;
-      background-color: var(--olive);
-      color: var(--bg);
-      margin: 0 auto 22px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 3px solid var(--bg);
-      outline: 2px solid var(--olive);
-      box-shadow: 0 4px 14px rgba(75, 88, 59, 0.14);
-    }
-
-    .logo-text {
-      font-size: 25px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      line-height: 1;
-    }
-
     .intro {
-      max-width: 720px;
-      margin: 0 auto 28px;
-      font-size: 17px;
+      margin: 0 auto 24px;
+      font-size: 16px;
       line-height: 1.8;
       color: var(--olive);
     }
 
-    .actions {
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 0 auto 30px;
+      width: 100%;
+    }
+
+    .logo-circle {
+      width: 165px;
+      height: 165px;
+      border-radius: 50%;
+      background-color: var(--olive);
+      color: var(--bg);
+      margin: 0 auto 28px;
       display: flex;
-      flex-wrap: wrap;
+      align-items: center;
       justify-content: center;
-      gap: 14px;
-      margin: 22px 0 32px;
-      direction: ltr;
+    }
+
+    .logo-text {
+      font-size: 30px;
+      font-weight: 600;
+      letter-spacing: 1px;
     }
 
     .btn {
       display: inline-block;
-      padding: 12px 22px;
-      border-radius: 999px;
-      border: 1.5px solid var(--olive);
-      background-color: var(--surface);
-      color: var(--olive);
+      padding: 13px 28px;
+      border-radius: 8px;
+      background-color: var(--olive);
+      color: var(--bg);
       text-decoration: none;
       font-size: 15px;
-      font-weight: 600;
-      transition: background-color 0.2s ease, color 0.2s ease;
+      font-weight: 400;
+      margin: 6px auto 26px;
+      transition: opacity 0.2s ease;
     }
 
     .btn:hover {
-      background-color: var(--olive);
-      color: var(--bg);
+      opacity: 0.9;
+    }
+
+    h2 {
+      margin: 34px 0 14px;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--olive);
+    }
+
+    .sub-text {
+      margin: 0 auto 14px;
+      font-size: 15px;
+      line-height: 1.8;
+      color: var(--olive);
+    }
+
+    .hours {
+      margin: 12px auto 34px;
+      font-size: 16px;
+      line-height: 2.2;
+      color: var(--olive);
+    }
+
+    .hours p {
+      margin: 0;
     }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      margin: 14px auto 28px;
-      background-color: var(--surface);
+      margin: 16px auto 28px;
+      background-color: var(--bg);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
     }
 
     th, td {
-      padding: 12px 14px;
+      padding: 13px 14px;
       border: 1px solid var(--border);
       text-align: center;
       font-size: 15px;
+      color: var(--olive);
     }
 
     th {
       background-color: var(--header-bg);
-      color: var(--olive);
       font-weight: 700;
     }
 
     td {
       background-color: var(--surface);
       font-weight: 400;
-      color: var(--olive);
     }
   </style>
 </head>
@@ -137,48 +143,40 @@
   <main class="container">
     <h1>باريو قهوة حي</h1>
 
+    <p class="intro">
+      وجهتك للقهوة المختصة، محاصيل فاخرة محمصة بعناية، ومشروبات تُحضّر لك بكل شغف.
+    </p>
+
+    <hr class="divider">
+
     <div class="logo-circle" aria-label="شعار باريو">
       <span class="logo-text">PARIÓ</span>
     </div>
 
-    <p class="intro">
-      مقهى هادئ وسط حي، محاصيل مختصة تُحضّر بعناية ومشروبات تناسب ذائقتك.
-    </p>
-
-    <div class="actions">
+    <div>
       <a class="btn" href="https://www.instagram.com/pario.cafe?cnvx=dnoweWI2aGd5YnRo" target="_blank" rel="noopener noreferrer">
-        Follow us on Instagram @pario.cafe
-      </a>
-      <a class="btn" href="https://maps.app.goo.gl/vV4KAzSxoFXpzW4W7?g_st=ic" target="_blank" rel="noopener noreferrer">
-        Visit us: Find our location on Google Maps
+        اضغط هنا لمتابعة باريو على إنستغرام
       </a>
     </div>
 
-    <h2>أوقات العمل</h2>
-    <table>
-      <thead>
-        <tr>
-          <th>اليوم</th>
-          <th>ساعات العمل</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>الأحد – الخميس</td>
-          <td>5:30 ص – 11:00 م</td>
-        </tr>
-        <tr>
-          <td>الجمعة</td>
-          <td>12:00 م – 11:00 م</td>
-        </tr>
-        <tr>
-          <td>السبت</td>
-          <td>9:00 ص – 11:00 م</td>
-        </tr>
-      </tbody>
-    </table>
+    <h2>موقع المقهى:</h2>
+    <p class="sub-text">
+      يسعدنا زيارتكم لفرع باريو، اضغط على الرابط للوصول إلى الموقع عبر خرائط قوقل:
+    </p>
+    <div>
+      <a class="btn" href="https://maps.app.goo.gl/vV4KAzSxoFXpzW4W7?g_st=ic" target="_blank" rel="noopener noreferrer">
+        افتح موقع باريو على خرائط قوقل
+      </a>
+    </div>
 
-    <h2>قائمة المشروبات والحلويات (OUR MENU)</h2>
+    <h2>أوقات العمل:</h2>
+    <div class="hours">
+      <p>الأحد إلى الخميس: <span dir="ltr">5:30 AM - 11:00 PM</span></p>
+      <p>الجمعة: <span dir="ltr">12:00 PM - 11:00 PM</span></p>
+      <p>السبت: <span dir="ltr">9:00 AM - 11:00 PM</span></p>
+    </div>
+
+    <h2>قائمة المشروبات والحلويات (OUR MENU):</h2>
     <table>
       <thead>
         <tr>
@@ -230,7 +228,13 @@
         </tr>
         <tr>
           <td>الحلى</td>
-          <td>يرجى سؤال الكاشير</td>
+          <td>كيكة يومية</td>
+          <td>حسب التوفر</td>
+        </tr>
+        <tr>
+          <td>الحلى</td>
+          <td>مخبوزات — يُرجى سؤال الكاشير عن توفر الحلى</td>
+          <td>حسب التوفر</td>
         </tr>
       </tbody>
     </table>
