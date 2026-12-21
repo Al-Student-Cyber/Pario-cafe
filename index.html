@@ -7,10 +7,11 @@
   <style>
     :root {
       --bg: #f4f3ef;
-      --olive: #364129;
+      --olive: #4b583b;
       --surface: #fbfaf7;
-      --border: #dedad0;
-      --text: #2e3624;
+      --header-bg: #ebe7de;
+      --border: #d8d3c8;
+      --text: #4b583b;
     }
 
     * {
@@ -21,7 +22,7 @@
       margin: 0;
       padding: 36px 20px 60px;
       background-color: var(--bg);
-      color: var(--olive);
+      color: var(--text);
       font-family: Arial, Tahoma, sans-serif;
       text-align: center;
     }
@@ -53,24 +54,18 @@
       color: var(--bg);
       margin: 0 auto 22px;
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 4px;
-      border: 3px solid rgba(54, 65, 41, 0.15);
-    }
-
-    .logo-mark {
-      font-size: 20px;
-      font-weight: 700;
-      line-height: 1;
+      border: 3px solid var(--bg);
+      outline: 2px solid var(--olive);
+      box-shadow: 0 4px 14px rgba(75, 88, 59, 0.14);
     }
 
     .logo-text {
-      font-size: 24px;
+      font-size: 25px;
       font-weight: 700;
       letter-spacing: 1px;
-      line-height: 1.1;
+      line-height: 1;
     }
 
     .intro {
@@ -78,7 +73,7 @@
       margin: 0 auto 28px;
       font-size: 17px;
       line-height: 1.8;
-      color: var(--text);
+      color: var(--olive);
     }
 
     .actions {
@@ -114,7 +109,7 @@
       margin: 14px auto 28px;
       background-color: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 12px;
       overflow: hidden;
     }
 
@@ -126,14 +121,15 @@
     }
 
     th {
-      background-color: #ece9e0;
+      background-color: var(--header-bg);
       color: var(--olive);
       font-weight: 700;
     }
 
     td {
+      background-color: var(--surface);
       font-weight: 400;
-      color: var(--text);
+      color: var(--olive);
     }
   </style>
 </head>
@@ -142,12 +138,11 @@
     <h1>باريو قهوة حي</h1>
 
     <div class="logo-circle" aria-label="شعار باريو">
-      <span class="logo-mark">P</span>
       <span class="logo-text">PARIÓ</span>
     </div>
 
     <p class="intro">
-      وجهتك للقهوة المختصة، محاصيل فاخرة محمصة بعناية، ومشروبات تُحضّر لك بكل شغف.
+      مقهى هادئ وسط حي، محاصيل مختصة تُحضّر بعناية ومشروبات تناسب ذائقتك.
     </p>
 
     <div class="actions">
@@ -169,16 +164,16 @@
       </thead>
       <tbody>
         <tr>
-          <td>الأحد إلى الخميس</td>
-          <td>5:30 AM - 11:00 PM</td>
+          <td>الأحد – الخميس</td>
+          <td>5:30 ص – 11:00 م</td>
         </tr>
         <tr>
           <td>الجمعة</td>
-          <td>12:00 PM - 11:00 PM</td>
+          <td>12:00 م – 11:00 م</td>
         </tr>
         <tr>
           <td>السبت</td>
-          <td>9:00 AM - 11:00 PM</td>
+          <td>9:00 ص – 11:00 م</td>
         </tr>
       </tbody>
     </table>
@@ -194,73 +189,53 @@
       </thead>
       <tbody>
         <tr>
-          <td>القهوة الساخنة</td>
-          <td>إسبريسو بابا تولو (محصول فاخر) - Espresso Papa Tolo</td>
-          <td>15 SAR</td>
+          <td>المشروبات الحارة</td>
+          <td>إسبريسو</td>
+          <td>14 ر.س</td>
         </tr>
         <tr>
-          <td>القهوة الساخنة</td>
-          <td>إسبريسو - Espresso</td>
-          <td>12 SAR</td>
+          <td>المشروبات الحارة</td>
+          <td>كورتادو</td>
+          <td>17 ر.س</td>
         </tr>
         <tr>
-          <td>القهوة الساخنة</td>
-          <td>أمريكانو - Americano</td>
-          <td>12 SAR</td>
+          <td>المشروبات الحارة</td>
+          <td>فلات وايت</td>
+          <td>18 ر.س</td>
         </tr>
         <tr>
-          <td>القهوة الساخنة</td>
-          <td>كورتادو - Cortado</td>
-          <td>13 SAR</td>
+          <td>المشروبات الحارة</td>
+          <td>لاتيه حار</td>
+          <td>19 ر.س</td>
         </tr>
         <tr>
-          <td>القهوة الساخنة</td>
-          <td>فلات وايت - Flat White</td>
-          <td>14 SAR</td>
-        </tr>
-        <tr>
-          <td>القهوة الساخنة</td>
-          <td>لاتيه - Latte</td>
-          <td>15 SAR</td>
-        </tr>
-        <tr>
-          <td>القهوة الساخنة</td>
-          <td>كابتشينو - Cappuccino</td>
-          <td>15 SAR</td>
+          <td>المشروبات الحارة</td>
+          <td>قهوة مقطرة (V60)</td>
+          <td>22 ر.س</td>
         </tr>
         <tr>
           <td>المشروبات الباردة</td>
-          <td>ألفريدو - Alfredo</td>
-          <td>15 SAR</td>
+          <td>آيس سبانش لاتيه</td>
+          <td>23 ر.س</td>
         </tr>
         <tr>
           <td>المشروبات الباردة</td>
-          <td>آيس أمريكانو - Iced Americano</td>
-          <td>13 SAR</td>
+          <td>V60 مثلج</td>
+          <td>23 ر.س</td>
         </tr>
         <tr>
-          <td>المشروبات الباردة</td>
-          <td>آيس لاتيه - Iced Latte</td>
-          <td>16 SAR</td>
+          <td>الحلى</td>
+          <td>كوكيز</td>
+          <td>حسب التوفر</td>
         </tr>
         <tr>
-          <td>المشروبات الباردة</td>
-          <td>آيس ماتشا - Iced Matcha</td>
-          <td>20 SAR</td>
+          <td>الحلى</td>
+          <td>كيكة يومية</td>
+          <td>حسب التوفر</td>
         </tr>
         <tr>
-          <td>القهوة المقطرة</td>
-          <td>V60 (بارد - حار)</td>
-          <td>18 SAR</td>
-        </tr>
-        <tr>
-          <td>القهوة المقطرة</td>
-          <td>Papa Tolo V60 (محصول فاخر)</td>
-          <td>21 SAR</td>
-        </tr>
-        <tr>
-          <td>الحلويات</td>
-          <td>تشكيلة حلويات طازجة يومياً — اسأل الكاشير عن التوفر</td>
+          <td>الحلى</td>
+          <td>مخبوزات — يُرجى سؤال الكاشير عن توفر الحلى</td>
           <td>حسب التوفر</td>
         </tr>
       </tbody>
