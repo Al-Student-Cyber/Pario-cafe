@@ -5,230 +5,40 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>باريو قهوة حي</title>
   <style>
-    :root {
-      --bg: #ebe7dc;
-      --surface: #fbfaf7;
-      --header-bg: #e3ded1;
-      --olive: #364129;
-      --border: #cfc9ba;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html, body {
-      margin: 0;
-      padding: 0;
-      background-color: var(--bg);
-      color: var(--olive);
-      font-family: Arial, Tahoma, sans-serif;
-      text-align: center;
-    }
-
-    body {
-      padding: 44px 20px 64px;
-    }
-
-    .container {
-      max-width: 820px;
-      margin: 0 auto;
-    }
-
-    .logo-circle {
-      width: 165px;
-      height: 165px;
-      border-radius: 50%;
-      background-color: var(--olive);
-      color: var(--bg);
-      margin: 0 auto 22px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .logo-text {
-      font-size: 30px;
-      font-weight: 600;
-      letter-spacing: 1px;
-    }
-
-    h1 {
-      margin: 0 0 12px;
-      font-size: 34px;
-      font-weight: 800;
-      color: var(--olive);
-    }
-
-    .intro {
-      margin: 0 auto 26px;
-      font-size: 16px;
-      line-height: 1.9;
-      color: var(--olive);
-      max-width: 640px;
-    }
-
-    .green-line {
-      border: none;
-      border-top: 2px solid var(--olive);
-      width: 280px;
-      margin: 34px auto;
-    }
-
-    h2 {
-      margin: 22px 0 14px;
-      font-size: 26px;
-      font-weight: 700;
-      color: var(--olive);
-    }
-
-    .hours {
-      margin: 12px auto 10px;
-      font-size: 16px;
-      line-height: 2.2;
-      color: var(--olive);
-    }
-
-    .hours p {
-      margin: 0;
-    }
-
-    .actions-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 14px;
-      margin: 20px auto 26px;
-    }
-
-    .light-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 13px 24px;
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      color: var(--olive);
-      text-decoration: none;
-      font-size: 15px;
-      font-weight: 600;
-      transition: opacity 0.2s ease;
-    }
-
-    .light-btn:hover {
-      opacity: 0.85;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 12px auto 18px;
-      background-color: var(--surface);
-      color: var(--olive);
-      border-radius: 12px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-    }
-
-    th, td {
-      padding: 14px 16px;
-      border: 1px solid var(--border);
-      text-align: center;
-      font-size: 15px;
-      color: var(--olive);
-    }
-
-    th {
-      background-color: var(--header-bg);
-      font-weight: 700;
-    }
-
-    td {
-      background-color: var(--surface);
-      font-weight: 400;
-    }
-
-    .dessert-row td {
-      background-color: var(--header-bg);
-      font-weight: 600;
-    }
+    :root { --bg:#ebe7dc; --row-bg:#f4f1ea; --olive:#364129; --line:rgba(54,65,41,0.18); }
+    * { box-sizing:border-box; }
+    html, body { margin:0; padding:0; background:var(--bg); color:var(--olive); font-family:Arial,Tahoma,sans-serif; text-align:center; }
+    body { padding:44px 20px 64px; }
+    .container { max-width:820px; margin:0 auto; }
+    .logo-circle { width:165px; height:165px; border-radius:50%; background:var(--olive); color:var(--bg); margin:0 auto 22px; display:flex; align-items:center; justify-content:center; }
+    .logo-text { font-size:30px; font-weight:600; letter-spacing:1px; }
+    h1 { margin:0 0 12px; font-size:34px; font-weight:800; }
+    .intro { margin:0 auto 26px; font-size:16px; line-height:1.9; max-width:640px; }
+    .green-line { border:none; border-top:2px solid var(--olive); width:280px; margin:34px auto; }
+    h2 { margin:22px 0 14px; font-size:26px; font-weight:700; }
+    .hours { margin:12px auto 10px; font-size:16px; line-height:2.2; }
+    .hours p { margin:0; }
+    .actions-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:14px; margin:20px auto 26px; }
+    .olive-btn { display:inline-flex; align-items:center; justify-content:center; padding:13px 24px; background:var(--olive); border:none; border-radius:10px; color:var(--bg); text-decoration:none; font-size:15px; font-weight:600; }
+    table { width:100%; border-collapse:collapse; margin:12px auto 18px; background:var(--row-bg); color:var(--olive); border:none; }
+    th, td { padding:15px 16px; border:none; border-bottom:1px solid var(--line); text-align:center; font-size:15px; }
+    th { font-weight:700; background:transparent; }
+    td { font-weight:400; background:transparent; }
+    tbody tr:last-child td { border-bottom:none; }
   </style>
 </head>
 <body>
   <main class="container">
-    <div class="logo-circle" aria-label="شعار باريو">
-      <span class="logo-text">PARIÓ</span>
-    </div>
-
+    <div class="logo-circle" aria-label="شعار باريو"><span class="logo-text">PARIÓ</span></div>
     <h1>باريو قهوة حي تحيّيك</h1>
-
-    <p class="intro">
-      وجهتك للقهوة المختصة ، محاصيل فاخرة ومشروبات تحضر لك بكل حب وشغف
-    </p>
-
+    <p class="intro">وجهتك للقهوة المختصة ، محاصيل فاخرة ومشروبات تحضر لك بكل حب وشغف</p>
     <h2>أوقات العمل:</h2>
     <div class="hours">
       <p>الأحد إلى الخميس: <span dir="ltr">5:30 AM - 11:00 PM</span></p>
       <p>الجمعة: <span dir="ltr">12:00 PM - 11:00 PM</span></p>
       <p>السبت: <span dir="ltr">9:00 AM - 11:00 PM</span></p>
     </div>
-
     <hr class="green-line">
-
     <div class="actions-row">
-      <a class="light-btn" href="https://maps.app.goo.gl/vV4KAzSxoFXpzW4W7?g_st=ic" target="_blank" rel="noopener noreferrer">
-        موقع باريو على خرائط قوقل
-      </a>
-      <a class="light-btn" href="https://www.instagram.com/pario.cafe?cnvx=dnoweWI2aGd5YnRo" target="_blank" rel="noopener noreferrer">
-        اضغط هنا لحسابهم على إنستغرام
-      </a>
-    </div>
-
-    <h2>قائمة الطعام (OUR MENU):</h2>
-
-    <table>
-      <thead>
-        <tr>
-          <th>الصنف</th>
-          <th>السعر</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>إسبريسو (حار)</td>
-          <td>14 ر.س</td>
-        </tr>
-        <tr>
-          <td>كورتادو (حار)</td>
-          <td>17 ر.س</td>
-        </tr>
-        <tr>
-          <td>فلات وايت (حار)</td>
-          <td>18 ر.س</td>
-        </tr>
-        <tr>
-          <td>لاتيه (حار)</td>
-          <td>19 ر.س</td>
-        </tr>
-        <tr>
-          <td>قهوة مقطرة (V60) (حار)</td>
-          <td>22 ر.س</td>
-        </tr>
-        <tr>
-          <td>آيس سبانش لاتيه (بارد)</td>
-          <td>23 ر.س</td>
-        </tr>
-        <tr>
-          <td>V60 مثلج (بارد)</td>
-          <td>23 ر.س</td>
-        </tr>
-        <tr class="dessert-row">
-          <td colspan="2">الحلويات — اسأل الكاشير</td>
-        </tr>
-      </tbody>
-    </table>
-  </main>
-</body>
-</html>
+      <a class="olive-btn" href="https://maps.app.goo.gl/vV4KAzSxoFXpzW4W7?g_st=ic" target="_blank" rel="noopener noreferrer">موقع باريو على خرائط قوقل</a>
+      <a
