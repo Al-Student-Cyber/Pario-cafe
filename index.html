@@ -6,12 +6,11 @@
   <title>باريو قهوة حي</title>
   <style>
     :root {
-      --bg: #f4f3ef;
+      --bg: #ebe7dc;
+      --surface: #fbfaf7;
+      --header-bg: #e3ded1;
       --olive: #364129;
-      --olive-soft: #435034;
-      --card-bg: #ebe7dc;
-      --border: #d5d0c3;
-      --border-olive: #566644;
+      --border: #cfc9ba;
     }
 
     * {
@@ -77,7 +76,7 @@
     }
 
     h2 {
-      margin: 14px 0 14px;
+      margin: 22px 0 14px;
       font-size: 26px;
       font-weight: 700;
       color: var(--olive);
@@ -100,15 +99,15 @@
       align-items: center;
       justify-content: center;
       gap: 14px;
-      margin: 18px auto 10px;
+      margin: 20px auto 26px;
     }
 
-    .location-box {
+    .light-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       padding: 13px 24px;
-      background-color: var(--card-bg);
+      background-color: var(--surface);
       border: 1px solid var(--border);
       border-radius: 10px;
       color: var(--olive);
@@ -118,26 +117,8 @@
       transition: opacity 0.2s ease;
     }
 
-    .location-box:hover {
-      opacity: 0.9;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 13px 24px;
-      border-radius: 10px;
-      background-color: var(--olive);
-      color: var(--bg);
-      text-decoration: none;
-      font-size: 15px;
-      font-weight: 400;
-      transition: opacity 0.2s ease;
-    }
-
-    .btn:hover {
-      opacity: 0.9;
+    .light-btn:hover {
+      opacity: 0.85;
     }
 
     .menu-block-title {
@@ -152,125 +133,26 @@
       width: 100%;
       border-collapse: collapse;
       margin: 0 auto 18px;
-      background-color: var(--olive);
-      color: var(--bg);
+      background-color: var(--surface);
+      color: var(--olive);
       border-radius: 12px;
       overflow: hidden;
-      border: 1px solid var(--border-olive);
+      border: 1px solid var(--border);
     }
 
     th, td {
       padding: 14px 16px;
-      border: 1px solid var(--border-olive);
+      border: 1px solid var(--border);
       text-align: center;
       font-size: 15px;
-      color: var(--bg);
+      color: var(--olive);
     }
 
     th {
-      background-color: var(--olive-soft);
+      background-color: var(--header-bg);
       font-weight: 700;
     }
 
     td {
-      background-color: var(--olive);
-      font-weight: 400;
-    }
-
-    .dessert-row td {
-      background-color: var(--olive-soft);
-      font-weight: 600;
-    }
-  </style>
-</head>
-<body>
-  <main class="container">
-    <div class="logo-circle" aria-label="شعار باريو">
-      <span class="logo-text">PARIÓ</span>
-    </div>
-
-    <h1>باريو قهوة حي تحيّيك</h1>
-
-    <p class="intro">
-      وجهتك للقهوة المختصة ، محاصيل فاخرة ومشروبات تحضر لك بكل حب وشغف
-    </p>
-
-    <hr class="green-line">
-
-    <h2>أوقات العمل:</h2>
-    <div class="hours">
-      <p>الأحد إلى الخميس: <span dir="ltr">5:30 AM - 11:00 PM</span></p>
-      <p>الجمعة: <span dir="ltr">12:00 PM - 11:00 PM</span></p>
-      <p>السبت: <span dir="ltr">9:00 AM - 11:00 PM</span></p>
-    </div>
-
-    <div class="actions-row">
-      <a class="location-box" href="https://maps.app.goo.gl/vV4KAzSxoFXpzW4W7?g_st=ic" target="_blank" rel="noopener noreferrer">
-        موقع باريو على خرائط قوقل
-      </a>
-      <a class="btn" href="https://www.instagram.com/pario.cafe?cnvx=dnoweWI2aGd5YnRo" target="_blank" rel="noopener noreferrer">
-        اضغط هنا لحسابهم على إنستغرام
-      </a>
-    </div>
-
-    <hr class="green-line">
-
-    <h2>قائمة الطعام (OUR MENU):</h2>
-
-    <div class="menu-block-title">المشروبات الحارة</div>
-    <table>
-      <thead>
-        <tr>
-          <th>الصنف</th>
-          <th>السعر</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>إسبريسو</td>
-          <td>14 ر.س</td>
-        </tr>
-        <tr>
-          <td>كورتادو</td>
-          <td>17 ر.س</td>
-        </tr>
-        <tr>
-          <td>فلات وايت</td>
-          <td>18 ر.س</td>
-        </tr>
-        <tr>
-          <td>لاتيه حار</td>
-          <td>19 ر.س</td>
-        </tr>
-        <tr>
-          <td>قهوة مقطرة (V60)</td>
-          <td>22 ر.س</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <div class="menu-block-title">المشروبات الباردة</div>
-    <table>
-      <thead>
-        <tr>
-          <th>الصنف</th>
-          <th>السعر</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>آيس سبانش لاتيه</td>
-          <td>23 ر.س</td>
-        </tr>
-        <tr>
-          <td>V60 مثلج</td>
-          <td>23 ر.س</td>
-        </tr>
-        <tr class="dessert-row">
-          <td colspan="2">الحلويات — اسأل الكاشير</td>
-        </tr>
-      </tbody>
-    </table>
-  </main>
-</body>
-</html>
+      background-color: var(--surface);
+      font
